@@ -1,20 +1,20 @@
-fastapi>=0.141.1
-uvicorn[standard]>=0.52.4
+fastapi>=0.165.0
+uvicorn[standard]>=0.55.0
 gunicorn>=26.2.0
 
-python-multipart>=0.0.32
-pydantic>=2.13.5
+python-multipart>=0.0.34
+pydantic>=2.14.4
 
-sqlalchemy>=2.0.52
-psycopg2-binary>=2.9.12
+sqlalchemy>=2.1.9
+psycopg2-binary>=2.9.13
 
-passlib[argon2]>=1.7.4
+passlib[argon2]>=1.9.5
 argon2-cffi>=23.1.0
 python-jose[cryptography]>=3.5.0
 
-python-dotenv>=1.2.3
+python-dotenv>=1.2.4
 
-numpy>=2.5.2
-opencv-python-headless>=5.0.0.93
+numpy>=2.5.5
+opencv-python-headless>=5.1.0.95
 
-ultralytics>=8.4.140
+ultralytics>=8.4.220
